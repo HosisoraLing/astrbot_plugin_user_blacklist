@@ -1,0 +1,9 @@
+name: astrbot_plugin_user_blacklist
+display_name: QQ 用户黑名单
+desc: 在消息进入处理队列前屏蔽指定 QQ 用户，覆盖私聊、群聊、命令和忙碌追问。
+version: v1.0.0
+author: HosisoraLing
+repo: https://github.com/HosisoraLing/astrbot_plugin_user_blacklist
+astrbot_version: ">=4.29.1"
+support_platforms:
+  - aiocqhttp

@@ -1,0 +1,8 @@
+{
+  "blocked_user_ids": {
+    "description": "QQ 用户黑名单",
+    "type": "list",
+    "hint": "填写 QQ 号。名单中的用户在所有群聊和私聊中都不会触发响应，无管理员豁免。修改后重新加载插件。",
+    "default": []
+  }
+}
