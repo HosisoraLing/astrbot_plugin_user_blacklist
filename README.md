@@ -63,4 +63,7 @@ python -m unittest discover -s data/plugins/astrbot_plugin_user_blacklist/tests 
 
 ## 许可证
 
-[MIT](LICENSE)
+[MIT + NO CLAUDE（MITNC-1.0）](LICENSE)
+
+
+此前按 MIT 发布的版本仍适用其原许可，见 [LICENSE.previous](LICENSE.previous)。
